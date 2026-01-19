@@ -1,0 +1,8 @@
+# Example configuration for Raus
+# Rename this file to .raus.yaml and place it in your project root or home directory
+
+excludes:
+  - LockingService
+  - HealthController
+  - MetricsService
+  - CrazyChattyService

@@ -1,0 +1,13 @@
+# Binaries
+/bin/
+raus
+
+# OS specific
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# Local config
+.raus.yaml

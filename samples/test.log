@@ -1,0 +1,16 @@
+api:dev: [Server] 54321  - 01/08/2026, 12:00:00 PM   DEBUG [AuthService] Object(4) {
+api:dev:   sessionId: 'a1b2c3d4-e5f6-7890-g1h2-i3j4k5l6m7n8',
+api:dev:   success: true,
+api:dev:   userId: 101,
+api:dev:   token: 'session-token-sample-20260108'
+api:dev: }
+api:dev: [Server] 54321  - 01/08/2026, 12:00:00 PM   DEBUG [CronJob] Completed cron job
+api:dev: [Server] 54321  - 01/08/2026, 12:00:00 PM   DEBUG [CronJob] Object(3) {
+api:dev:   id: 'x1y2z3',
+api:dev:   jobName: 'cleanupTempFiles',
+api:dev:   durationMs: 1500.5
+api:dev: }
+api:dev: [Server] 54321  - 01/08/2026, 12:00:01 PM   DEBUG [PaymentService] Processing payment
+api:dev: [Server] 54321  - 01/08/2026, 12:00:01 PM   DEBUG [PaymentService] Object(1) {
+api:dev:   amount: '50.00 USD'
+api:dev: }
